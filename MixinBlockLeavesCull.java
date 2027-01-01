@@ -1,7 +1,7 @@
 package com.hyperopt.mixin;
 
 import com.hyperopt.config.HyperOptConfig;
-import net.minecraft.block.BlockLeavesBase;
+import net.minecraft.block.BlockLeaves;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.util.EnumFacing;
 import net.minecraft.util.math.BlockPos;
@@ -11,7 +11,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-@Mixin(BlockLeavesBase.class)
+@Mixin(BlockLeaves.class)
 public abstract class MixinBlockLeavesCull {
 
     @Inject(method = "shouldSideBeRendered", at = @At("HEAD"), cancellable = true)
@@ -25,7 +25,7 @@ public abstract class MixinBlockLeavesCull {
         if (!HyperOptConfig.cullLeaves) return;
 
         IBlockState neighbor = blockAccess.getBlockState(pos.offset(side));
-        if (neighbor.getBlock() instanceof BlockLeavesBase) {
+        if (neighbor.getBlock() instanceof BlockLeaves) {
             cir.setReturnValue(false);
         }
     }
