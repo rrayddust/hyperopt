@@ -1,0 +1,31 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.hyperopt.mixin",
+  "refmap": "mixins.hyperopt.refmap.json",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "MixinMathHelper",
+    "MixinEntityLivingAI",
+    "MixinWorldLighting",
+    "MixinResourceLocation",
+    "MixinClassInheritanceMultiMap"
+  ],
+  "client": [
+    "AccessorParticle",
+    "AccessorBakedQuad",
+    "MixinMinecraftDynamicFPS",
+    "MixinBlockLeavesCull",
+    "MixinRenderManagerCulling",
+    "MixinTileEntityCulling",
+    "MixinParticleCulling",
+    "MixinGameSettingsVBO",
+    "MixinChunkRenderDispatcher",
+    "MixinChunkRenderContainer",
+    "MixinCompiledChunk",
+    "MixinRenderChunkSprites",
+    "MixinBakedQuadSpriteTrack",
+    "MixinTextureAtlasSprite",
+    "MixinTextureMapSmartAnim"
+  ]
+}

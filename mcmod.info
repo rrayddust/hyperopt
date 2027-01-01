@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "hyperopt",
+    "name": "HyperOpt",
+    "description": "Deep client & server optimization for 1.12.2 combining ideas from modern Fabric optimization mods, OptiFine, Nothirium, Alfheim, and FoamFix.",
+    "version": "1.0.0",
+    "mcversion": "1.12.2",
+    "authorList": ["HyperOpt"]
+  }
+]
