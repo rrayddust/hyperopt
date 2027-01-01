@@ -55,9 +55,7 @@ jar {
         attributes(
             'FMLCorePlugin': 'com.hyperopt.core.HyperOptPlugin',
             'FMLCorePluginContainsFMLMod': 'true',
-            'ForceLoadAsMod': 'true',
-            'TweakClass': 'org.spongepowered.asm.launch.MixinTweaker',
-            'MixinConfigs': 'mixins.hyperopt.json'
+            'ForceLoadAsMod': 'true'
         )
     }
 }
